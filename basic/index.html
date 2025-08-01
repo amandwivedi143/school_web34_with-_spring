@@ -1,0 +1,2277 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>M.S.G.M School Kusmara - Official Website</title>
+    <meta name="description" content="M.S.G.M School Kusmara - Providing quality education since 2000. Join us for a better learning future with expert instructors and comprehensive curriculum." />
+    <meta name="keywords" content="M.S.G.M School, Kusmara, education, school, admission, learning" />
+    <meta name="author" content="M.S.G.M School" />
+    
+    <!-- Favicon -->
+    <link rel="shortcut icon" href="./favicon.svg" type="image/svg+xml" />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="./assets/css/style.css" />
+    <link rel="stylesheet" href="./assets/css/custom.css" />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Urbanist:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Custom Styles for Results and Fee Sections -->
+    <style>
+      /* Results Section Styles */
+      .results-content {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 30px;
+        margin-bottom: 40px;
+      }
+      
+      .results-card {
+        background-color: rgba(255, 255, 255, 0.9);
+        padding: 25px;
+        border-radius: 15px;
+        box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        transition: all 0.3s ease;
+      }
+      
+      .results-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+      }
+      
+      .results-list {
+        list-style-type: none;
+        padding: 0;
+        margin-top: 15px;
+      }
+      
+      .results-item {
+        padding: 10px 0;
+        border-bottom: 1px solid #eee;
+      }
+      
+      .results-item:last-child {
+        border-bottom: none;
+      }
+      
+      /* Fee Section Styles */
+      .fee-content {
+        background-color: rgba(255, 255, 255, 0.9);
+        padding: 25px;
+        border-radius: 15px;
+        box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        margin-bottom: 40px;
+      }
+      
+      .fee-notes {
+        margin-top: 30px;
+      }
+      
+      /* About Section Responsive Styles */
+      .about-banner {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin-bottom: 30px;
+        width: 100%;
+        position: relative;
+        z-index: 1;
+        overflow: hidden;
+        border-radius: 40px 40px 40px 40px / 30px 30px 30px 30px;
+        max-width: 550px;
+        height: 450px;
+        margin-left: auto;
+        margin-right: auto;
+        background: linear-gradient(135deg, rgba(255,255,255,0.1), rgba(255,255,255,0.05));
+        padding: 20px;
+        box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+        border: 1px solid rgba(255,255,255,0.2);
+      }
+      
+      .about-banner::before {
+        content: "";
+        position: absolute;
+        top: 10px;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 95%;
+        height: 95%;
+        background: rgba(255,255,255,0.08);
+        border-radius: 35px 35px 35px 35px / 25px 25px 25px 25px;
+        filter: blur(15px);
+        z-index: -1;
+      }
+      
+      .about-img {
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+        display: block;
+        position: relative;
+        border-radius: 30px 30px 30px 30px / 20px 20px 20px 20px;
+        transition: all 0.5s ease;
+      }
+      
+      .about-section {
+        position: relative;
+        overflow: hidden;
+      }
+      
+      .about-section::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: linear-gradient(135deg, rgba(255,255,255,0.05) 0%, rgba(255,255,255,0) 100%);
+        z-index: 0;
+      }
+      
+      /* Responsive Styles */
+      @media (max-width: 768px) {
+        .results-content {
+          grid-template-columns: 1fr;
+        }
+        
+        .fee-table {
+          overflow-x: auto;
+          display: block;
+        }
+        
+        .about-banner {
+          padding: 0;
+          margin: 0 auto 20px auto;
+          text-align: center;
+          max-width: 100%;
+        }
+        
+        .about-img {
+          width: 100%;
+          max-width: 450px;
+          margin: 0 auto;
+          display: block;
+        }
+      }
+      
+      @media (max-width: 480px) {
+        .about-img {
+          max-width: 100%;
+          max-height: 400px;
+          margin: 0 auto;
+        }
+        
+        .about-banner {
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          width: 100%;
+        }
+      }
+    </style>
+
+    <!-- Preload Images -->
+    <link rel="preload" as="image" href="./assets/images/hero-banner.png" />
+    <link
+      rel="preload"
+      as="image"
+      href="./assets/images/hero-abs-1.png"
+      media="(min-width: 768px)"
+    />
+    <link
+      rel="preload"
+      as="image"
+      href="./assets/images/hero-abs-2.png"
+      media="(min-width: 768px)"
+    />
+    
+    <!-- Structured Data for SEO -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "School",
+      "name": "M.S.G.M School Kusmara",
+      "description": "M.S.G.M School was established in 2000 and provides quality education with expert instructors and comprehensive curriculum.",
+      "url": "https://msgmschool.com",
+      "telephone": "+919084915252",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Mainpuri Road",
+        "addressLocality": "Kusmara",
+        "addressRegion": "Uttar Pradesh",
+        "postalCode": "205121",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "27.1767",
+        "longitude": "78.0081"
+      },
+      "foundingDate": "2000",
+      "founder": {
+        "@type": "Person",
+        "name": "Arun Acharya"
+      },
+      "alumni": {
+        "@type": "Person",
+        "name": "Over 10,000 students"
+      }
+    }
+    </script>
+  </head>
+
+  <body id="top">
+    <!-- Skip to content link for accessibility -->
+    <a href="#main-content" class="skip-to-content">Skip to content</a>
+    
+    <!-- 
+    - #HEADER
+  -->
+
+    <header class="header" data-header>
+      <div class="container">
+        <h1>
+          <a href="#" class="logo" aria-label="M.S.G.M School Kusmara" style="display: flex; align-items: center;">
+            <img src="./assets/images/logo.png" alt="M.S.G.M School Logo" width="45" height="45" class="logo-img" style="margin-right: 10px; border-radius: 50%; box-shadow: 0 3px 10px rgba(0,0,0,0.1);">
+            <span>M.S.G.M School Kusmara</span>
+          </a>
+        </h1>
+
+        <nav class="navbar" data-navbar aria-label="Main navigation">
+          <div class="navbar-top">
+            <a href="#" class="logo" aria-label="M.S.G.M School" style="display: flex; align-items: center;">
+              <img src="./assets/images/logo.png" alt="M.S.G.M School Logo" width="35" height="35" class="logo-img" style="margin-right: 10px; border-radius: 50%; box-shadow: 0 3px 10px rgba(0,0,0,0.1);">
+              <span>M.S.G.M School</span>
+            </a>
+
+            <button
+              class="nav-close-btn"
+              aria-label="Close menu"
+              data-nav-toggler
+            >
+              <ion-icon name="close-outline" aria-hidden="true"></ion-icon>
+            </button>
+          </div>
+
+          <ul class="navbar-list">
+            <li class="navbar-item">
+              <a href="#home" class="navbar-link" data-nav-toggler>Home</a>
+            </li>
+
+            <li class="navbar-item">
+              <a href="#about" class="navbar-link" data-nav-toggler>About</a>
+            </li>
+
+            <li class="navbar-item">
+              <a href="#benefits" class="navbar-link" data-nav-toggler
+                >Benefits</a
+              >
+            </li>
+
+            <li class="navbar-item">
+              <a href="#classes" class="navbar-link" data-nav-toggler
+                >Classes</a
+              >
+            </li>
+
+            <li class="navbar-item">
+              <a href="#results" class="navbar-link" data-nav-toggler
+                >Results</a
+              >
+            </li>
+
+            <li class="navbar-item">
+              <a href="#fee" class="navbar-link" data-nav-toggler
+                >Fee Structure</a
+              >
+            </li>
+
+            <li class="navbar-item">
+              <a href="#events" class="navbar-link" data-nav-toggler
+                >Events</a
+              >
+            </li>
+
+            <li class="navbar-item">
+              <a href="#gallery" class="navbar-link" data-nav-toggler
+                >Gallery</a
+              >
+            </li>
+
+            <li class="navbar-item">
+              <a href="#memories" class="navbar-link" data-nav-toggler
+                >Memories</a
+              >
+            </li>
+
+            <li class="navbar-item">
+              <a href="#tuition" class="navbar-link" data-nav-toggler
+                >School Admission</a
+              >
+            </li>
+            <li class="navbar-item">
+              <a
+                href="https://registration.neghs.site/"
+                target="_blank"
+                rel="noopener"
+                class="navbar-link"
+                data-nav-toggler
+                >Get Admission <span class="visually-hidden">(opens in a new tab)</span></a
+              >
+            </li>
+          </ul>
+        </nav>
+
+        <div class="header-actions">
+          <button
+            class="header-action-btn"
+            aria-label="Open search"
+            data-search-toggler
+          >
+            <ion-icon name="search-outline" aria-hidden="true"></ion-icon>
+          </button>
+
+          <a
+            href="tel:+919084915252"
+            class="header-action-btn login-btn"
+            aria-label="Contact us at +91 9084915252"
+          >
+            <ion-icon name="person-outline" aria-hidden="true"></ion-icon>
+
+            <span class="span">CONTACT US</span>
+          </a>
+
+          <button
+            class="header-action-btn nav-open-btn"
+            aria-label="Open menu"
+            data-nav-toggler
+            style="font-size: 24px; cursor: pointer; display: flex; align-items: center; justify-content: center;"
+          >
+            <ion-icon name="menu-outline" aria-hidden="true"></ion-icon>
+          </button>
+        </div>
+
+        <div class="overlay" data-nav-toggler data-overlay></div>
+      </div>
+    </header>
+
+    <!-- 
+    - #SEARCH BOX
+  -->
+
+    <div class="search-container" data-search-box role="search">
+      <div class="container">
+        <button
+          class="search-close-btn"
+          aria-label="Close search"
+          data-search-toggler
+        >
+          <ion-icon name="close-outline" aria-hidden="true"></ion-icon>
+        </button>
+
+        <div class="search-wrapper">
+          <form id="site-search-form" action="#" method="get" class="search-form">
+            <input
+              type="search"
+              name="search"
+              placeholder="Search throughout the website..."
+              aria-label="Search throughout the website"
+              class="search-field"
+              required
+            />
+            <div class="search-options">
+              <label class="search-option">
+                <input type="radio" name="search-type" value="all" checked> All
+              </label>
+              <label class="search-option">
+                <input type="radio" name="search-type" value="classes"> Classes
+              </label>
+              <label class="search-option">
+                <input type="radio" name="search-type" value="events"> Events
+              </label>
+              <label class="search-option">
+                <input type="radio" name="search-type" value="gallery"> Gallery
+              </label>
+            </div>
+            <button type="submit" class="search-submit" aria-label="Submit search">
+              <ion-icon name="search-outline" aria-hidden="true"></ion-icon>
+              <span>Search</span>
+            </button>
+          </form>
+          
+          <div id="search-results" class="search-results">
+            <!-- Search results will appear here -->
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      // Search functionality
+      document.addEventListener('DOMContentLoaded', function() {
+        const searchForm = document.getElementById('site-search-form');
+        const searchResults = document.getElementById('search-results');
+        
+        searchForm.addEventListener('submit', function(e) {
+          e.preventDefault();
+          const searchTerm = this.querySelector('.search-field').value.toLowerCase();
+          const searchType = document.querySelector('input[name="search-type"]:checked').value;
+          
+          // Clear previous results
+          searchResults.innerHTML = '';
+          
+          if (searchTerm.length < 2) {
+            searchResults.innerHTML = '<p>Please enter at least 2 characters to search.</p>';
+            return;
+          }
+          
+          // Perform search based on content in the page
+          const searchableElements = document.querySelectorAll('h1, h2, h3, p, .card-title, .event-title, .memory-title');
+          let results = [];
+          
+          searchableElements.forEach(element => {
+            const text = element.textContent.toLowerCase();
+            const elementType = getElementType(element);
+            
+            // Filter by search type if not "all"
+            if (searchType !== 'all') {
+              const sectionElement = findParentSection(element);
+              if (sectionElement && !sectionElement.id.includes(searchType)) {
+                return;
+              }
+            }
+            
+            if (text.includes(searchTerm)) {
+              const resultItem = {
+                title: element.textContent.trim(),
+                type: elementType,
+                link: getElementLink(element)
+              };
+              results.push(resultItem);
+            }
+          });
+          
+          // Display results
+          if (results.length > 0) {
+            const resultsList = document.createElement('ul');
+            resultsList.className = 'search-results-list';
+            
+            results.forEach(result => {
+              const listItem = document.createElement('li');
+              listItem.className = 'search-result-item';
+              listItem.innerHTML = `
+                <a href="${result.link}" class="search-result-link">
+                  <span class="result-title">${result.title}</span>
+                  <span class="result-type">${result.type}</span>
+                </a>
+              `;
+              resultsList.appendChild(listItem);
+            });
+            
+            searchResults.appendChild(resultsList);
+          } else {
+            searchResults.innerHTML = '<p>No results found. Try different keywords or search type.</p>';
+          }
+        });
+        
+        // Helper functions
+        function getElementType(element) {
+          const tagName = element.tagName.toLowerCase();
+          if (tagName === 'h1') return 'Main Heading';
+          if (tagName === 'h2') return 'Section Heading';
+          if (tagName === 'h3') return 'Sub Heading';
+          if (element.classList.contains('card-title')) return 'Class';
+          if (element.classList.contains('event-title')) return 'Event';
+          if (element.classList.contains('memory-title')) return 'Memory';
+          return 'Content';
+        }
+        
+        function findParentSection(element) {
+          let current = element;
+          while (current && current !== document.body) {
+            if (current.tagName.toLowerCase() === 'section' && current.id) {
+              return current;
+            }
+            current = current.parentElement;
+          }
+          return null;
+        }
+        
+        function getElementLink(element) {
+          const section = findParentSection(element);
+          return section ? `#${section.id}` : '#';
+        }
+      });
+    </script>
+
+    <style>
+      /* Search Styles */
+      .search-wrapper {
+        position: relative;
+      }
+      
+      .search-field {
+        padding-right: 50px;
+        font-size: 1.1rem;
+      }
+      
+      .search-options {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 15px;
+        margin: 15px 0;
+      }
+      
+      .search-option {
+        display: flex;
+        align-items: center;
+        gap: 5px;
+        font-size: 0.9rem;
+        color: #fff;
+        cursor: pointer;
+      }
+      
+      .search-submit {
+        display: flex;
+        align-items: center;
+        gap: 5px;
+        padding: 10px 20px;
+        background-color: #17a2b8;
+        color: white;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        transition: all 0.3s ease;
+      }
+      
+      .search-submit:hover {
+        background-color: #138496;
+      }
+      
+      .search-results {
+        margin-top: 20px;
+        max-height: 300px;
+        overflow-y: auto;
+        background-color: rgba(255, 255, 255, 0.95);
+        border-radius: 10px;
+        padding: 0;
+      }
+      
+      .search-results p {
+        padding: 15px;
+        color: #333;
+        text-align: center;
+      }
+      
+      .search-results-list {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+      }
+      
+      .search-result-item {
+        border-bottom: 1px solid #eee;
+      }
+      
+      .search-result-item:last-child {
+        border-bottom: none;
+      }
+      
+      .search-result-link {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 12px 15px;
+        color: #333;
+        text-decoration: none;
+        transition: background-color 0.3s ease;
+      }
+      
+      .search-result-link:hover {
+        background-color: rgba(23, 162, 184, 0.1);
+      }
+      
+      .result-title {
+        font-weight: 500;
+      }
+      
+      .result-type {
+        font-size: 0.8rem;
+        color: #666;
+        background-color: #f0f0f0;
+        padding: 3px 8px;
+        border-radius: 12px;
+      }
+    </style>
+
+    <main id="main-content">
+      <article>
+        <!-- Hero Section -->
+        <section
+          class="hero"
+          id="home"
+          aria-label="hero"
+          style="background-image: url('./assets/images/hero-bg.jpg')"
+        >
+          <div class="container">
+            <div class="hero-content">
+              <p class="section-subtitle">Better Learning Future With Us</p>
+
+              <h2 class="h1 hero-title">Unlocking Education, Shaping Futures</h2>
+
+              <p class="hero-text">
+                M.S.G.M School was established by Arun
+                Acharya, famously known as (Acharya ji) in 2000, and
+                has taught over 10,000+ students from the very beginning. Now owned
+                and managed by Sir Saurav and Shvetansh.
+              </p>
+
+              <a
+                href="https://m.facebook.com/msgmkusmara/"
+                class="btn btn-primary"
+                target="_blank"
+                rel="noopener"
+                aria-label="View school activities on Facebook (opens in a new tab)"
+              >
+                <span class="span">View School Activities</span>
+
+                <ion-icon
+                  name="arrow-forward-outline"
+                  aria-hidden="true"
+                ></ion-icon>
+              </a>
+            </div>
+          </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="section about" id="about" aria-label="about">
+          <div class="container">
+            <figure class="about-banner">
+              <img
+                src="./assets/images/illustration.jpg"
+                loading="lazy"
+                alt="Students engaged in learning activities at M.S.G.M School"
+                class="about-img"
+                style="border-radius: 30px 30px 30px 30px / 20px 20px 20px 20px; box-shadow: 0 10px 30px rgba(0,0,0,0.08); transition: all 0.4s ease; filter: brightness(1.05); border: 3px solid transparent; background-clip: padding-box;"
+              />
+            </figure>
+
+            <div class="about-content">
+              <p class="section-subtitle">Who We Are</p>
+
+              <h2 class="h2 section-title">We Offer The Best Education</h2>
+
+              <ul class="about-list">
+                <li class="about-item">
+                  <div class="item-icon item-icon-1">
+                    <img
+                      src="./assets/images/about-icon-1.png"
+                      width="30"
+                      height="30"
+                      loading="lazy"
+                      alt=""
+                      aria-hidden="true"
+                    />
+                  </div>
+
+                  <div>
+                    <h3 class="h3 item-title">Expert Instructors</h3>
+
+                    <p class="item-text">
+                      We have the best-in-class teaching faculty in the region, dedicated to student success.
+                    </p>
+                  </div>
+                </li>
+
+                <li class="about-item">
+                  <div class="item-icon item-icon-2">
+                    <img
+                      src="./assets/images/about-icon-2.png"
+                      width="30"
+                      height="30"
+                      loading="lazy"
+                      alt=""
+                      aria-hidden="true"
+                    />
+                  </div>
+
+                  <div>
+                    <h3 class="h3 item-title">Up-to-Date Curriculum</h3>
+
+                    <p class="item-text">
+                      We follow comprehensive curricula from basic to advanced levels, ensuring complete education.
+                    </p>
+                  </div>
+                </li>
+
+                <li class="about-item">
+                  <div class="item-icon item-icon-3">
+                    <img
+                      src="./assets/images/about-icon-3.png"
+                      width="30"
+                      height="30"
+                      loading="lazy"
+                      alt=""
+                      aria-hidden="true"
+                    />
+                  </div>
+
+                  <div>
+                    <h3 class="h3 item-title">Exceptional Student Community</h3>
+
+                    <p class="item-text">
+                      Our students are high achievers with broad vision and ambitious goals for their future.
+                    </p>
+                  </div>
+                </li>
+              </ul>
+
+              <a
+                href="https://www.facebook.com/profile.php?id=100083138351633"
+                class="btn btn-primary"
+                target="_blank"
+                rel="noopener"
+                aria-label="Learn more about us on Facebook (opens in a new tab)"
+              >
+                <span class="span">Learn More About Us</span>
+
+                <ion-icon
+                  name="arrow-forward-outline"
+                  aria-hidden="true"
+                ></ion-icon>
+              </a>
+            </div>
+          </div>
+        </section>
+        <!-- 
+        - #CATEGORY
+      -->
+        <section class="section category" id="benefits" aria-label="benefits">
+          <div class="container">
+            <p class="section-subtitle">
+              Benefits of Learning at M.S.G.M School
+            </p>
+
+            <h2 class="h2 section-title">
+              Comprehensive Subjects and Courses
+            </h2>
+
+            <ul class="grid-list" role="list">
+              <li>
+                <div class="category-card">
+                  <div class="card-icon" aria-hidden="true">
+                    <ion-icon name="briefcase-outline"></ion-icon>
+                  </div>
+
+                  <div>
+                    <h3 class="h3 card-title">
+                      <a href="#" aria-label="Learn more about Personal Development">Personal Development</a>
+                    </h3>
+
+                    <span class="card-meta">Comprehensive curriculum</span>
+                  </div>
+                </div>
+              </li>
+
+              <li>
+                <div class="category-card">
+                  <div class="card-icon" aria-hidden="true">
+                    <ion-icon name="file-tray-full-outline"></ion-icon>
+                  </div>
+
+                  <div>
+                    <h3 class="h3 card-title">
+                      <a href="#" aria-label="Learn more about Physics Study">Physics Study</a>
+                    </h3>
+
+                    <span class="card-meta">Hands-on learning</span>
+                  </div>
+                </div>
+              </li>
+
+              <li>
+                <div class="category-card">
+                  <div class="card-icon" aria-hidden="true">
+                    <ion-icon name="color-palette-outline"></ion-icon>
+                  </div>
+
+                  <div>
+                    <h3 class="h3 card-title">
+                      <a href="#" aria-label="Learn more about Art & Design">Art & Design</a>
+                    </h3>
+
+                    <span class="card-meta">Creative expression</span>
+                  </div>
+                </div>
+              </li>
+
+              <li>
+                <div class="category-card">
+                  <div class="card-icon" aria-hidden="true">
+                    <ion-icon name="layers-outline"></ion-icon>
+                  </div>
+
+                  <div>
+                    <h3 class="h3 card-title">
+                      <a href="#" aria-label="Learn more about Management Skills">Management Skills</a>
+                    </h3>
+
+                    <span class="card-meta">Leadership development</span>
+                  </div>
+                </div>
+              </li>
+
+              <li>
+                <div class="category-card">
+                  <div class="card-icon" aria-hidden="true">
+                    <ion-icon name="laptop-outline"></ion-icon>
+                  </div>
+
+                  <div>
+                    <h3 class="h3 card-title">
+                      <a href="#" aria-label="Learn more about Chemistry Study">Chemistry Study</a>
+                    </h3>
+
+                    <span class="card-meta">Laboratory experience</span>
+                  </div>
+                </div>
+              </li>
+
+              <li>
+                <div class="category-card">
+                  <div class="card-icon" aria-hidden="true">
+                    <ion-icon name="thumbs-up-outline"></ion-icon>
+                  </div>
+
+                  <div>
+                    <h3 class="h3 card-title">
+                      <a href="#" aria-label="Learn more about Biology Study">Biology Study</a>
+                    </h3>
+
+                    <span class="card-meta">Practical applications</span>
+                  </div>
+                </div>
+              </li>
+
+              <li>
+                <div class="category-card">
+                  <div class="card-icon" aria-hidden="true">
+                    <ion-icon name="arrow-up"></ion-icon>
+                  </div>
+
+                  <div>
+                    <h3 class="h3 card-title">
+                      <a href="#" aria-label="Learn more about Hindi Study">Hindi Study</a>
+                    </h3>
+
+                    <span class="card-meta">Language proficiency</span>
+                  </div>
+                </div>
+              </li>
+
+              <li>
+                <div class="category-card">
+                  <div class="card-icon" aria-hidden="true">
+                    <ion-icon name="star-outline"></ion-icon>
+                  </div>
+
+                  <div>
+                    <h3 class="h3 card-title">
+                      <a href="#" aria-label="Learn more about Mathematics Study">Mathematics Study</a>
+                    </h3>
+
+                    <span class="card-meta">Problem-solving skills</span>
+                  </div>
+                </div>
+              </li>
+
+              <li>
+                <div class="category-card">
+                  <div class="card-icon" aria-hidden="true">
+                    <ion-icon name="medkit-outline"></ion-icon>
+                  </div>
+
+                  <div>
+                    <h3 class="h3 card-title">
+                      <a href="#" aria-label="Learn more about Health & Lifestyle">Health & Lifestyle</a>
+                    </h3>
+
+                    <span class="card-meta">Holistic development</span>
+                  </div>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </section>
+
+        <!-- 
+        - #COURSE
+      -->
+
+        <section
+          class="section course"
+          id="classes"
+          aria-label="course"
+          style="background-image: url('./assets/images/course-bg.jpg')"
+        >
+          <div class="container">
+            <p class="section-subtitle">Popular Classes</p>
+
+            <h2 class="h2 section-title">Our Popular Classes</h2>
+
+            <ul class="grid-list">
+              <li>
+                <div class="course-card">
+                  <figure class="card-banner">
+                    <img
+                      src="./assets/images/1.png"
+                      width="370"
+                      height="270"
+                      loading="lazy"
+                      alt="School Students"
+                      class="img-cover"
+                    />
+                  </figure>
+
+                  <div class="card-actions">
+                    <span class="badge">Basic</span>
+
+                    <button
+                      class="whishlist-btn"
+                      aria-label="Add to whishlist"
+                      data-whish-btn
+                    >
+                      <ion-icon name="heart"></ion-icon>
+                    </button>
+                  </div>
+
+                  <div class="card-content">
+                    <ul class="card-meta-list">
+                      <li class="card-meta-item">
+                        <ion-icon
+                          name="reader-outline"
+                          aria-hidden="true"
+                        ></ion-icon>
+
+                        <span class="card-meta-text">7 Lessons</span>
+                      </li>
+
+                      <li class="card-meta-item">
+                        <ion-icon
+                          name="time-outline"
+                          aria-hidden="true"
+                        ></ion-icon>
+
+                        <time datetime="PT18H15M44S" class="card-meta-text"
+                          >6 Hours Daily</time
+                        >
+                      </li>
+                    </ul>
+
+                    <h3 class="h3">
+                      <a href="#" class="card-title"
+                        >Students of Nursery and KG Classes</a
+                      >
+                    </h3>
+
+                    <div class="rating-wrapper">
+                      <div class="rating">
+                        <ion-icon name="star"></ion-icon>
+                        <ion-icon name="star"></ion-icon>
+                        <ion-icon name="star"></ion-icon>
+                        <ion-icon name="star"></ion-icon>
+                        <ion-icon name="star"></ion-icon>
+                      </div>
+
+                      <span class="rating-text">(Parents Reviews)</span>
+                    </div>
+
+                    <div class="card-footer">
+                      <div class="card-price">
+                        <span class="span">1000 RS</span>
+
+                        <del class="del">5000 RS</del>
+                      </div>
+
+                      <div class="card-meta-item">
+                        <ion-icon
+                          name="people-outline"
+                          aria-hidden="true"
+                        ></ion-icon>
+
+                        <span class="card-meta-text">30 Students</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </li>
+
+              <li>
+                <div class="course-card">
+                  <figure class="card-banner">
+                    <img
+                      src="./assets/images/2.png"
+                      width="370"
+                      height="270"
+                      loading="lazy"
+                      alt="School Students"
+                      class="img-cover"
+                    />
+                  </figure>
+
+                  <div class="card-actions">
+                    <span class="badge">Basic</span>
+
+                    <button
+                      class="whishlist-btn"
+                      aria-label="Add to whishlist"
+                      data-whish-btn
+                    >
+                      <ion-icon name="heart"></ion-icon>
+                    </button>
+                  </div>
+
+                  <div class="card-content">
+                    <ul class="card-meta-list">
+                      <li class="card-meta-item">
+                        <ion-icon
+                          name="reader-outline"
+                          aria-hidden="true"
+                        ></ion-icon>
+
+                        <span class="card-meta-text">7 Lessons</span>
+                      </li>
+
+                      <li class="card-meta-item">
+                        <ion-icon
+                          name="time-outline"
+                          aria-hidden="true"
+                        ></ion-icon>
+
+                        <time datetime="PT18H15M44S" class="card-meta-text"
+                          >6 Hours Daily</time
+                        >
+                      </li>
+                    </ul>
+
+                    <h3 class="h3">
+                      <a href="#" class="card-title">Students of 1st Class</a>
+                    </h3>
+
+                    <div class="rating-wrapper">
+                      <div class="rating">
+                        <ion-icon name="star"></ion-icon>
+                        <ion-icon name="star"></ion-icon>
+                        <ion-icon name="star"></ion-icon>
+                        <ion-icon name="star"></ion-icon>
+                        <ion-icon name="star"></ion-icon>
+                      </div>
+
+                      <span class="rating-text">(Parents Reviews)</span>
+                    </div>
+
+                    <div class="card-footer">
+                      <div class="card-price">
+                        <span class="span">1000 RS</span>
+
+                        <del class="del">5000 RS</del>
+                      </div>
+
+                      <div class="card-meta-item">
+                        <ion-icon
+                          name="people-outline"
+                          aria-hidden="true"
+                        ></ion-icon>
+
+                        <span class="card-meta-text">30 Students</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </li>
+
+              <li>
+                <div class="course-card">
+                  <figure class="card-banner">
+                    <img
+                      src="./assets/images/3.png"
+                      width="370"
+                      height="270"
+                      loading="lazy"
+                      alt="School Students"
+                      class="img-cover"
+                    />
+                  </figure>
+
+                  <div class="card-actions">
+                    <span class="badge">Basic</span>
+
+                    <button
+                      class="whishlist-btn"
+                      aria-label="Add to whishlist"
+                      data-whish-btn
+                    >
+                      <ion-icon name="heart"></ion-icon>
+                    </button>
+                  </div>
+
+                  <div class="card-content">
+                    <ul class="card-meta-list">
+                      <li class="card-meta-item">
+                        <ion-icon
+                          name="reader-outline"
+                          aria-hidden="true"
+                        ></ion-icon>
+
+                        <span class="card-meta-text">7 Lessons</span>
+                      </li>
+
+                      <li class="card-meta-item">
+                        <ion-icon
+                          name="time-outline"
+                          aria-hidden="true"
+                        ></ion-icon>
+
+                        <time datetime="PT18H15M44S" class="card-meta-text"
+                          >6 Hours Daily</time
+                        >
+                      </li>
+                    </ul>
+
+                    <h3 class="h3">
+                      <a href="#" class="card-title"
+                        >Students of 2nd & 3rd Classes</a
+                      >
+                    </h3>
+
+                    <div class="rating-wrapper">
+                      <div class="rating">
+                        <ion-icon name="star"></ion-icon>
+                        <ion-icon name="star"></ion-icon>
+                        <ion-icon name="star"></ion-icon>
+                        <ion-icon name="star"></ion-icon>
+                        <ion-icon name="star"></ion-icon>
+                      </div>
+
+                      <span class="rating-text">(Parents Reviews)</span>
+                    </div>
+
+                    <div class="card-footer">
+                      <div class="card-price">
+                        <span class="span">1000 RS</span>
+
+                        <del class="del">5000 RS</del>
+                      </div>
+
+                      <div class="card-meta-item">
+                        <ion-icon
+                          name="people-outline"
+                          aria-hidden="true"
+                        ></ion-icon>
+
+                        <span class="card-meta-text">30 Students</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </li>
+
+              <li>
+                <div class="course-card">
+                  <figure class="card-banner">
+                    <img
+                      src="./assets/images/4.png"
+                      width="370"
+                      height="270"
+                      loading="lazy"
+                      alt="School Students"
+                      class="img-cover"
+                    />
+                  </figure>
+
+                  <div class="card-actions">
+                    <span class="badge">Basic</span>
+
+                    <button
+                      class="whishlist-btn"
+                      aria-label="Add to whishlist"
+                      data-whish-btn
+                    >
+                      <ion-icon name="heart"></ion-icon>
+                    </button>
+                  </div>
+
+                  <div class="card-content">
+                    <ul class="card-meta-list">
+                      <li class="card-meta-item">
+                        <ion-icon
+                          name="reader-outline"
+                          aria-hidden="true"
+                        ></ion-icon>
+
+                        <span class="card-meta-text">7 Lessons</span>
+                      </li>
+
+                      <li class="card-meta-item">
+                        <ion-icon
+                          name="time-outline"
+                          aria-hidden="true"
+                        ></ion-icon>
+
+                        <time datetime="PT18H15M44S" class="card-meta-text"
+                          >6 Hours Daily</time
+                        >
+                      </li>
+                    </ul>
+
+                    <h3 class="h3">
+                      <a href="#" class="card-title"
+                        >Students of Fourth & Fifth Classes</a
+                      >
+                    </h3>
+
+                    <div class="rating-wrapper">
+                      <div class="rating">
+                        <ion-icon name="star"></ion-icon>
+                        <ion-icon name="star"></ion-icon>
+                        <ion-icon name="star"></ion-icon>
+                        <ion-icon name="star"></ion-icon>
+                        <ion-icon name="star"></ion-icon>
+                      </div>
+
+                      <span class="rating-text">(Parents Reviews)</span>
+                    </div>
+
+                    <div class="card-footer">
+                      <div class="card-price">
+                        <span class="span">1000 RS</span>
+
+                        <del class="del">5000 RS</del>
+                      </div>
+
+                      <div class="card-meta-item">
+                        <ion-icon
+                          name="people-outline"
+                          aria-hidden="true"
+                        ></ion-icon>
+
+                        <span class="card-meta-text">50 Students</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </li>
+
+              <li>
+                <div class="course-card">
+                  <figure class="card-banner">
+                    <img
+                      src="./assets/images/5.png"
+                      width="370"
+                      height="270"
+                      loading="lazy"
+                      alt="School Students"
+                      class="img-cover"
+                    />
+                  </figure>
+
+                  <div class="card-actions">
+                    <span class="badge">Intermediate</span>
+
+                    <button
+                      class="whishlist-btn"
+                      aria-label="Add to whishlist"
+                      data-whish-btn
+                    >
+                      <ion-icon name="heart"></ion-icon>
+                    </button>
+                  </div>
+
+                  <div class="card-content">
+                    <ul class="card-meta-list">
+                      <li class="card-meta-item">
+                        <ion-icon
+                          name="reader-outline"
+                          aria-hidden="true"
+                        ></ion-icon>
+
+                        <span class="card-meta-text">7 Lessons</span>
+                      </li>
+
+                      <li class="card-meta-item">
+                        <ion-icon
+                          name="time-outline"
+                          aria-hidden="true"
+                        ></ion-icon>
+
+                        <time datetime="PT18H15M44S" class="card-meta-text"
+                          >6 Hours Daily</time
+                        >
+                      </li>
+                    </ul>
+
+                    <h3 class="h3">
+                      <a href="#" class="card-title"
+                        >Students of Six & Seven Classes</a
+                      >
+                    </h3>
+
+                    <div class="rating-wrapper">
+                      <div class="rating">
+                        <ion-icon name="star"></ion-icon>
+                        <ion-icon name="star"></ion-icon>
+                        <ion-icon name="star"></ion-icon>
+                        <ion-icon name="star"></ion-icon>
+                        <ion-icon name="star"></ion-icon>
+                      </div>
+
+                      <span class="rating-text">(Parents Reviews)</span>
+                    </div>
+
+                    <div class="card-footer">
+                      <div class="card-price">
+                        <span class="span">1000 RS</span>
+
+                        <del class="del">5000 RS</del>
+                      </div>
+
+                      <div class="card-meta-item">
+                        <ion-icon
+                          name="people-outline"
+                          aria-hidden="true"
+                        ></ion-icon>
+
+                        <span class="card-meta-text">50 Students</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </li>
+
+              <li>
+                <div class="course-card">
+                  <figure class="card-banner">
+                    <img
+                      src="./assets/images/6.png"
+                      width="370"
+                      height="270"
+                      loading="lazy"
+                      alt="School Students"
+                      class="img-cover"
+                    />
+                  </figure>
+
+                  <div class="card-actions">
+                    <span class="badge">Intermediate</span>
+
+                    <button
+                      class="whishlist-btn"
+                      aria-label="Add to whishlist"
+                      data-whish-btn
+                    >
+                      <ion-icon name="heart"></ion-icon>
+                    </button>
+                  </div>
+
+                  <div class="card-content">
+                    <ul class="card-meta-list">
+                      <li class="card-meta-item">
+                        <ion-icon
+                          name="reader-outline"
+                          aria-hidden="true"
+                        ></ion-icon>
+
+                        <span class="card-meta-text">7 Lessons</span>
+                      </li>
+
+                      <li class="card-meta-item">
+                        <ion-icon
+                          name="time-outline"
+                          aria-hidden="true"
+                        ></ion-icon>
+
+                        <time datetime="PT18H15M44S" class="card-meta-text"
+                          >6 Hours Daily</time
+                        >
+                      </li>
+                    </ul>
+
+                    <h3 class="h3">
+                      <a href="#" class="card-title">Students of Eight Class</a>
+                    </h3>
+
+                    <div class="rating-wrapper">
+                      <div class="rating">
+                        <ion-icon name="star"></ion-icon>
+                        <ion-icon name="star"></ion-icon>
+                        <ion-icon name="star"></ion-icon>
+                        <ion-icon name="star"></ion-icon>
+                        <ion-icon name="star"></ion-icon>
+                      </div>
+
+                      <span class="rating-text">(Parents Reviews)</span>
+                    </div>
+
+                    <div class="card-footer">
+                      <div class="card-price">
+                        <span class="span">1000 RS</span>
+
+                        <del class="del">5000 RS</del>
+                      </div>
+
+                      <div class="card-meta-item">
+                        <ion-icon
+                          name="people-outline"
+                          aria-hidden="true"
+                        ></ion-icon>
+
+                        <span class="card-meta-text">50 Students</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </li>
+            </ul>
+
+            <a href="#" class="btn btn-primary">
+              <span class="span"
+                >These are All Mandatory Classes To Attend</span
+              >
+
+              <ion-icon name="education-outline" aria-hidden="true"></ion-icon>
+            </a>
+          </div>
+        </section>
+
+        <!-- 
+        - #RESULTS
+      -->
+
+        <section class="section course" id="results" aria-label="results" style="background-image: url('./assets/images/course-bg.jpg')">
+          <div class="container">
+            <p class="section-subtitle">Academic Excellence</p>
+
+            <h2 class="h2 section-title">Our Outstanding Results</h2>
+
+            <div class="results-content">
+              <div class="results-card">
+                <h3 class="h3">Board Examination Results 2024</h3>
+                <p class="section-text">Our students have consistently achieved excellent results in board examinations. Here are some highlights:</p>
+                
+                <ul class="results-list">
+                  <li class="results-item">
+                    <strong>Class 10:</strong> 95% students scored above 80% marks
+                  </li>
+                  <li class="results-item">
+                    <strong>Class 8:</strong> 90% students scored above 85% marks
+                  </li>
+                  <li class="results-item">
+                    <strong>Top Performers:</strong> 10 students ranked in district top 50
+                  </li>
+                </ul>
+              </div>
+
+              <div class="results-card">
+                <h3 class="h3">Competitive Exam Achievements</h3>
+                <p class="section-text">Our students have excelled in various competitive examinations:</p>
+                
+                <ul class="results-list">
+                  <li class="results-item">
+                    <strong>Science Olympiad:</strong> 15 students qualified for national level
+                  </li>
+                  <li class="results-item">
+                    <strong>Mathematics Competition:</strong> 8 students received gold medals
+                  </li>
+                  <li class="results-item">
+                    <strong>Sports:</strong> District champions in cricket and kabaddi
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            <a href="#" class="btn btn-primary">
+              <span class="span">View Detailed Results</span>
+              <ion-icon name="trophy-outline" aria-hidden="true"></ion-icon>
+            </a>
+          </div>
+        </section>
+
+        <!-- 
+        - #FEE STRUCTURE
+      -->
+
+        <section class="section newsletter" id="fee" aria-label="fee" style="background-image: url('./assets/images/newsletter-bg.jpg')">
+          <div class="container">
+            <p class="section-subtitle">Affordable Education</p>
+
+            <h2 class="h2 section-title">Our Fee Structure</h2>
+
+            <div class="fee-content">
+              <div class="fee-table">
+                <table style="width: 100%; border-collapse: collapse; margin: 20px 0; background-color: rgba(255, 255, 255, 0.9); border-radius: 10px; overflow: hidden; box-shadow: 0 5px 15px rgba(0,0,0,0.1);">
+                  <thead>
+                    <tr style="background-color: #17a2b8; color: white;">
+                      <th style="padding: 12px 15px; text-align: left;">Class</th>
+                      <th style="padding: 12px 15px; text-align: left;">Admission Fee</th>
+                      <th style="padding: 12px 15px; text-align: left;">Monthly Fee</th>
+                      <th style="padding: 12px 15px; text-align: left;">Annual Fee</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr style="border-bottom: 1px solid #dddddd;">
+                      <td style="padding: 12px 15px;">Nursery - KG</td>
+                      <td style="padding: 12px 15px;">₹1000</td>
+                      <td style="padding: 12px 15px;">₹1000</td>
+                      <td style="padding: 12px 15px;">₹2000</td>
+                    </tr>
+                    <tr style="border-bottom: 1px solid #dddddd; background-color: rgba(242, 242, 242, 0.5);">
+                      <td style="padding: 12px 15px;">Class 1 - 5</td>
+                      <td style="padding: 12px 15px;">₹1500</td>
+                      <td style="padding: 12px 15px;">₹1200</td>
+                      <td style="padding: 12px 15px;">₹2500</td>
+                    </tr>
+                    <tr style="border-bottom: 1px solid #dddddd;">
+                      <td style="padding: 12px 15px;">Class 6 - 8</td>
+                      <td style="padding: 12px 15px;">₹2000</td>
+                      <td style="padding: 12px 15px;">₹1500</td>
+                      <td style="padding: 12px 15px;">₹3000</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+
+              <div class="fee-notes">
+                <h3 class="h3">Additional Information</h3>
+                <ul class="fee-notes-list" style="list-style-type: disc; padding-left: 20px; margin-top: 10px;">
+                  <li>Sibling discount of 10% available for second child</li>
+                  <li>Scholarship available for meritorious students</li>
+                  <li>Transportation fees vary based on distance</li>
+                  <li>Books and uniform costs are separate</li>
+                </ul>
+              </div>
+            </div>
+
+            <a href="tel:+919084915252" class="btn btn-primary">
+              <span class="span">Contact For Fee Details</span>
+              <ion-icon name="cash-outline" aria-hidden="true"></ion-icon>
+            </a>
+          </div>
+        </section>
+
+        <!-- 
+        - #EVENTS
+      -->
+
+        <section class="section course" id="events" aria-label="events">
+          <div class="container">
+            <p class="section-subtitle">School Events</p>
+
+            <h2 class="h2 section-title">Upcoming & Recent Events</h2>
+
+            <div class="events-container">
+              <!-- Event 1 -->
+              <div class="event-card fade-in">
+                <figure class="event-banner">
+                  <img 
+                    src="./assets/images/event-1.jpg" 
+                    alt="Annual Sports Day event at M.S.G.M School" 
+                    class="img-cover"
+                    loading="lazy"
+                    width="100%"
+                    height="auto"
+                  >
+                  <div class="event-date">
+                    <span class="month">Apr</span>
+                    <span class="date">15</span>
+                  </div>
+                </figure>
+
+                <div class="event-content">
+                  <h3 class="h3 event-title">Annual Sports Day</h3>
+                  
+                  <div class="event-metadata">
+                    <div class="meta-item">
+                      <ion-icon name="time-outline" aria-hidden="true"></ion-icon>
+                      <span>9:00 AM - 4:00 PM</span>
+                    </div>
+                    
+                    <div class="meta-item">
+                      <ion-icon name="location-outline" aria-hidden="true"></ion-icon>
+                      <span>School Playground</span>
+                    </div>
+                  </div>
+                  
+                  <p class="event-description">
+                    Join us for our annual sports day celebration featuring various athletic competitions, team events, and exciting prizes for participants.
+                  </p>
+                  
+                  <a href="#" class="btn-text">
+                    <span class="span">Learn More</span>
+                    <ion-icon name="arrow-forward" aria-hidden="true"></ion-icon>
+                  </a>
+                </div>
+              </div>
+
+              <!-- Event 2 -->
+              <div class="event-card fade-in">
+                <figure class="event-banner">
+                  <img 
+                    src="./assets/images/event-2.jpg" 
+                    alt="Science Exhibition at M.S.G.M School" 
+                    class="img-cover"
+                    loading="lazy"
+                    width="100%"
+                    height="auto"
+                  >
+                  <div class="event-date">
+                    <span class="month">May</span>
+                    <span class="date">10</span>
+                  </div>
+                </figure>
+
+                <div class="event-content">
+                  <h3 class="h3 event-title">Science Exhibition</h3>
+                  
+                  <div class="event-metadata">
+                    <div class="meta-item">
+                      <ion-icon name="time-outline" aria-hidden="true"></ion-icon>
+                      <span>10:00 AM - 3:00 PM</span>
+                    </div>
+                    
+                    <div class="meta-item">
+                      <ion-icon name="location-outline" aria-hidden="true"></ion-icon>
+                      <span>School Auditorium</span>
+                    </div>
+                  </div>
+                  
+                  <p class="event-description">
+                    Students will showcase their innovative science projects and experiments. Parents and community members are invited to witness young scientific minds at work.
+                  </p>
+                  
+                  <a href="#" class="btn-text">
+                    <span class="span">Learn More</span>
+                    <ion-icon name="arrow-forward" aria-hidden="true"></ion-icon>
+                  </a>
+                </div>
+              </div>
+
+              <!-- Event 3 -->
+              <div class="event-card fade-in">
+                <figure class="event-banner">
+                  <img 
+                    src="./assets/images/event-3.jpg" 
+                    alt="Annual Cultural Festival at M.S.G.M School" 
+                    class="img-cover"
+                    loading="lazy"
+                    width="100%"
+                    height="auto"
+                  >
+                  <div class="event-date">
+                    <span class="month">Jun</span>
+                    <span class="date">25</span>
+                  </div>
+                </figure>
+
+                <div class="event-content">
+                  <h3 class="h3 event-title">Annual Cultural Festival</h3>
+                  
+                  <div class="event-metadata">
+                    <div class="meta-item">
+                      <ion-icon name="time-outline" aria-hidden="true"></ion-icon>
+                      <span>5:00 PM - 9:00 PM</span>
+                    </div>
+                    
+                    <div class="meta-item">
+                      <ion-icon name="location-outline" aria-hidden="true"></ion-icon>
+                      <span>School Grounds</span>
+                    </div>
+                  </div>
+                  
+                  <p class="event-description">
+                    A celebration of art, music, dance, and drama. Students will perform various cultural programs showcasing India's rich cultural heritage.
+                  </p>
+                  
+                  <a href="#" class="btn-text">
+                    <span class="span">Learn More</span>
+                    <ion-icon name="arrow-forward" aria-hidden="true"></ion-icon>
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <a href="#" class="btn btn-primary">
+              <span class="span">View All Events</span>
+              <ion-icon name="calendar-outline" aria-hidden="true"></ion-icon>
+            </a>
+          </div>
+        </section>
+
+        <!-- 
+        - #GALLERY
+      -->
+
+        <section class="section gallery" id="gallery" aria-label="photo gallery">
+          <div class="container">
+            <p class="section-subtitle">Our Memories</p>
+
+            <h2 class="h2 section-title">School Photo Gallery</h2>
+
+            <div class="gallery-container">
+              <div class="gallery-item">
+                <img src="./assets/images/1.png" alt="Students in classroom" loading="lazy" class="gallery-img">
+                <div class="gallery-overlay">
+                  <span>Classroom Activities</span>
+                </div>
+              </div>
+              
+              <div class="gallery-item">
+                <img src="./assets/images/2.png" alt="School sports event" loading="lazy" class="gallery-img">
+                <div class="gallery-overlay">
+                  <span>Sports Activities</span>
+                </div>
+              </div>
+              
+              <div class="gallery-item">
+                <img src="./assets/images/3.png" alt="Science lab experiments" loading="lazy" class="gallery-img">
+                <div class="gallery-overlay">
+                  <span>Science Lab</span>
+                </div>
+              </div>
+              
+              <div class="gallery-item">
+                <img src="./assets/images/4.png" alt="Annual day celebration" loading="lazy" class="gallery-img">
+                <div class="gallery-overlay">
+                  <span>Annual Day</span>
+                </div>
+              </div>
+              
+              <div class="gallery-item">
+                <img src="./assets/images/5.png" alt="Art and craft activities" loading="lazy" class="gallery-img">
+                <div class="gallery-overlay">
+                  <span>Art & Craft</span>
+                </div>
+              </div>
+              
+              <div class="gallery-item">
+                <img src="./assets/images/6.png" alt="School cultural program" loading="lazy" class="gallery-img">
+                <div class="gallery-overlay">
+                  <span>Cultural Program</span>
+                </div>
+              </div>
+              
+              <div class="gallery-item">
+                <img src="./assets/images/course-1.jpg" alt="Computer lab" loading="lazy" class="gallery-img">
+                <div class="gallery-overlay">
+                  <span>Computer Lab</span>
+                </div>
+              </div>
+              
+              <div class="gallery-item">
+                <img src="./assets/images/course-2.jpg" alt="Library activities" loading="lazy" class="gallery-img">
+                <div class="gallery-overlay">
+                  <span>Library</span>
+                </div>
+              </div>
+              
+              <div class="gallery-item">
+                <img src="./assets/images/course-3.jpg" alt="Outdoor activities" loading="lazy" class="gallery-img">
+                <div class="gallery-overlay">
+                  <span>Outdoor Activities</span>
+                </div>
+              </div>
+              
+              <div class="gallery-item">
+                <img src="./assets/images/course-4.jpg" alt="School assembly" loading="lazy" class="gallery-img">
+                <div class="gallery-overlay">
+                  <span>School Assembly</span>
+                </div>
+              </div>
+              
+              <div class="gallery-item">
+                <img src="./assets/images/course-5.jpg" alt="Music class" loading="lazy" class="gallery-img">
+                <div class="gallery-overlay">
+                  <span>Music Class</span>
+                </div>
+              </div>
+              
+              <div class="gallery-item">
+                <img src="./assets/images/course-6.jpg" alt="School trip" loading="lazy" class="gallery-img">
+                <div class="gallery-overlay">
+                  <span>School Trip</span>
+                </div>
+              </div>
+            </div>
+
+            <a href="#" class="btn btn-primary">
+              <span class="span">View Full Gallery</span>
+              <ion-icon name="images-outline" aria-hidden="true"></ion-icon>
+            </a>
+          </div>
+        </section>
+
+        <!-- 
+        - #MEMORIES
+      -->
+
+        <section class="section memories" id="memories" aria-label="school memories">
+          <div class="container">
+            <p class="section-subtitle">Our School Journey</p>
+
+            <h2 class="h2 section-title">Memorable Moments</h2>
+            
+            <div class="memories-timeline">
+              <!-- Memory 1 -->
+              <div class="memory-item fade-in">
+                <div class="memory-year">
+                  <span>2022</span>
+                </div>
+                <div class="memory-content">
+                  <div class="memory-image-container">
+                    <img 
+                      src="./assets/images/about-banner.jpg" 
+                      alt="Annual Day Celebration 2022" 
+                      class="memory-img"
+                      loading="lazy"
+                    >
+                  </div>
+                  <div class="memory-details">
+                    <h3 class="h3 memory-title">Annual Day Celebration</h3>
+                    <p class="memory-description">
+                      Our students showcased their talents through various cultural performances during the Annual Day celebration. The event was attended by parents, teachers, and distinguished guests.
+                    </p>
+                    <div class="memory-meta">
+                      <span><ion-icon name="calendar-outline" aria-hidden="true"></ion-icon> December 15, 2022</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Memory 2 -->
+              <div class="memory-item fade-in">
+                <div class="memory-year">
+                  <span>2023</span>
+                </div>
+                <div class="memory-content">
+                  <div class="memory-image-container">
+                    <img 
+                      src="./assets/images/about-abs-1.jpg" 
+                      alt="Science Exhibition 2023" 
+                      class="memory-img"
+                      loading="lazy"
+                    >
+                  </div>
+                  <div class="memory-details">
+                    <h3 class="h3 memory-title">Science Exhibition</h3>
+                    <p class="memory-description">
+                      Students demonstrated their scientific knowledge and creativity through innovative projects at our annual Science Exhibition. The event encouraged critical thinking and problem-solving skills.
+                    </p>
+                    <div class="memory-meta">
+                      <span><ion-icon name="calendar-outline" aria-hidden="true"></ion-icon> March 22, 2023</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Memory 3 -->
+              <div class="memory-item fade-in">
+                <div class="memory-year">
+                  <span>2023</span>
+                </div>
+                <div class="memory-content">
+                  <div class="memory-image-container">
+                    <img 
+                      src="./assets/images/about-abs-2.jpg" 
+                      alt="Sports Day 2023" 
+                      class="memory-img"
+                      loading="lazy"
+                    >
+                  </div>
+                  <div class="memory-details">
+                    <h3 class="h3 memory-title">Annual Sports Day</h3>
+                    <p class="memory-description">
+                      Our Annual Sports Day featured various athletic competitions where students showcased their physical prowess and sportsmanship. The event promoted teamwork and healthy competition.
+                    </p>
+                    <div class="memory-meta">
+                      <span><ion-icon name="calendar-outline" aria-hidden="true"></ion-icon> August 10, 2023</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Memory 4 -->
+              <div class="memory-item fade-in">
+                <div class="memory-year">
+                  <span>2024</span>
+                </div>
+                <div class="memory-content">
+                  <div class="memory-image-container">
+                    <img 
+                      src="./assets/images/cta-banner.jpg" 
+                      alt="Republic Day Celebration 2024" 
+                      class="memory-img"
+                      loading="lazy"
+                    >
+                  </div>
+                  <div class="memory-details">
+                    <h3 class="h3 memory-title">Republic Day Celebration</h3>
+                    <p class="memory-description">
+                      Students and staff celebrated Republic Day with patriotic fervor. The event included flag hoisting, cultural performances, and speeches highlighting the importance of our constitution.
+                    </p>
+                    <div class="memory-meta">
+                      <span><ion-icon name="calendar-outline" aria-hidden="true"></ion-icon> January 26, 2024</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Memory 5 -->
+              <div class="memory-item fade-in">
+                <div class="memory-year">
+                  <span>2024</span>
+                </div>
+                <div class="memory-content">
+                  <div class="memory-image-container">
+                    <img 
+                      src="./assets/images/9.webp" 
+                      alt="Educational Field Trip 2024" 
+                      class="memory-img"
+                      loading="lazy"
+                    >
+                  </div>
+                  <div class="memory-details">
+                    <h3 class="h3 memory-title">Educational Field Trip</h3>
+                    <p class="memory-description">
+                      Students visited historical sites and museums as part of our educational field trip program. These excursions provided practical knowledge and enhanced classroom learning through real-world experiences.
+                    </p>
+                    <div class="memory-meta">
+                      <span><ion-icon name="calendar-outline" aria-hidden="true"></ion-icon> February 18, 2024</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <a href="#" class="btn btn-primary">
+              <span class="span">View More Memories</span>
+              <ion-icon name="heart-outline" aria-hidden="true"></ion-icon>
+            </a>
+          </div>
+        </section>
+
+        <!-- 
+        - #CTA
+      -->
+
+        <section
+          class="section cta"
+          id="tuition"
+          aria-label="workshop"
+          style="background-image: url('./assets/images/cta-bg.png')"
+        >
+          <div class="container">
+            <figure class="cta-banner">
+              <img
+                src="./assets/images/Screenshot 2025-03-08 205958.png"
+                width="100%"
+                height="auto"
+                loading="lazy"
+                alt="cta banner"
+                style="object-fit: cover; max-width: 100%; max-height: 600px; border-radius: 8px; box-shadow: 0 5px 15px rgba(0,0,0,0.1); transition: all 0.3s ease;"
+              />
+            </figure>
+
+            <div class="cta-content">
+              <p class="section-subtitle">M.S.G.M School</p>
+
+              <h2 class="h2 section-title">Join Our M.S.G.M School</h2>
+
+              <p class="section-text">
+                Learn from the experienced teachers who cover-up your study
+                subjects and give you the path to success, managed by sir Saurav yadav.
+      
+              </p>
+
+              <a
+                href="tel:+919084915252"
+                target="_blank"
+                class="btn btn-secondary"
+              >
+                <span class="span">Contact For School Admission</span>
+
+                <ion-icon
+                  name="arrow-forward-outline"
+                  aria-hidden="true"
+                ></ion-icon>
+              </a>
+            </div>
+          </div>
+        </section>
+
+        <!-- 
+        - #NEWSLETTER
+      -->
+
+        <section
+          class="section newsletter"
+          id="admission"
+          aria-label="newsletter"
+          style="background-image: url('./assets/images/newsletter-bg.jpg')"
+        >
+          <div class="container">
+            <p class="section-subtitle">
+              Get admission in M.S.G.M School.
+            </p>
+
+            <h2 class="h2 section-title">
+              We will contact you via your mobile number with more details
+            </h2>
+
+            <form
+              action="https://formspree.io/f/xjvqrygn"
+              method="POST"
+              class="newsletter-form"
+            >
+              <div class="input-wrapper">
+                <input
+                  type="tel"
+                  name="phone_number"
+                  aria-label="tel"
+                  placeholder="Enter your mobile number"
+                  required
+                  class="email-field"
+                />
+
+                <ion-icon
+                  name="mail-open-outline"
+                  aria-hidden="true"
+                ></ion-icon>
+              </div>
+
+              <button type="submit" class="btn btn-primary">
+                <span class="span">Contact Admission</span>
+
+                <ion-icon
+                  name="arrow-forward-outline"
+                  aria-hidden="true"
+                ></ion-icon>
+              </button>
+            </form>
+          </div>
+        </section>
+      </article>
+    </main>
+
+    <!-- 
+    - #FOOTER
+  -->
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-top">
+          <div class="footer-brand">
+            <a href="#" class="logo">M.S.G.M School</a>
+
+            <p class="section-text">
+              The best school to teach students about their important education
+              and to empower their life, vision, and overall productivity with
+              great teachers.
+            </p>
+
+            <ul class="social-list">
+              <li>
+                <a
+                  href="https://web.facebook.com/profile.php?id=100083138351633&_rdc=1&_rdr"
+                  class="social-link"
+                  target="_blank"
+                >
+                  <ion-icon name="logo-facebook"></ion-icon>
+                </a>
+              </li>
+
+              <li>
+                <a
+                  href="https://m.facebook.com/msgmkusmara/"
+                  class="social-link"
+                  target="_blank"
+                >
+                  <ion-icon name="logo-facebook"></ion-icon>
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <ul class="footer-list">
+            <li>
+              <p class="footer-list-title">Explore</p>
+            </li>
+
+            <li>
+              <a href="#" class="footer-link">
+                <ion-icon name="chevron-forward" aria-hidden="true"></ion-icon>
+
+                <span class="span">About Us</span>
+              </a>
+            </li>
+
+            <li>
+              <a href="#" class="footer-link">
+                <ion-icon name="chevron-forward" aria-hidden="true"></ion-icon>
+
+                <span class="span">Upcoming Events</span>
+              </a>
+            </li>
+
+            <li>
+              <a href="#" class="footer-link">
+                <ion-icon name="chevron-forward" aria-hidden="true"></ion-icon>
+
+                <span class="span">Blog & News</span>
+              </a>
+            </li>
+
+            <li>
+              <a href="#" class="footer-link">
+                <ion-icon name="chevron-forward" aria-hidden="true"></ion-icon>
+
+                <span class="span">FAQ Question</span>
+              </a>
+            </li>
+
+            <li>
+              <a href="#" class="footer-link">
+                <ion-icon name="chevron-forward" aria-hidden="true"></ion-icon>
+
+                <span class="span">Testimonials</span>
+              </a>
+            </li>
+          </ul>
+
+          <ul class="footer-list">
+            <li>
+              <p class="footer-list-title">Useful Links</p>
+            </li>
+
+            <li>
+              <a href="#" class="footer-link">
+                <ion-icon name="chevron-forward" aria-hidden="true"></ion-icon>
+
+                <span class="span">Instructors Profile</span>
+              </a>
+            </li>
+
+            <li>
+              <a href="#" class="footer-link">
+                <ion-icon name="chevron-forward" aria-hidden="true"></ion-icon>
+
+                <span class="span">Popular Courses</span>
+              </a>
+            </li>
+
+            <li>
+              <a href="#" class="footer-link">
+                <ion-icon name="chevron-forward" aria-hidden="true"></ion-icon>
+
+                <span class="span">Terms & Conditions</span>
+              </a>
+            </li>
+            <li>
+              <a href="#" class="footer-link">
+                <ion-icon name="chevron-forward" aria-hidden="true"></ion-icon>
+
+                <span class="span">Privacy Policy</span>
+              </a>
+            </li>
+            <li>
+              <a href="admin/login.html" class="footer-link">
+                <ion-icon name="lock-closed-outline" aria-hidden="true"></ion-icon>
+
+                <span class="span">Admin Portal</span>
+              </a>
+            </li>
+          </ul>
+
+          <ul class="footer-list">
+            <li>
+              <p class="footer-list-title">Contact Info</p>
+            </li>
+
+            <li class="footer-item">
+              <ion-icon name="location-outline" aria-hidden="true"></ion-icon>
+
+              <address class="footer-link">
+                Mainpuri Road, kusmara.
+              </address>
+            </li>
+
+            <li class="footer-item">
+              <ion-icon name="call" aria-hidden="true"></ion-icon>
+
+              <a href="tel:+91 9084915252" class="footer-link"
+                >+91 9084915252</a
+              >
+            </li>
+
+            <li class="footer-item">
+              <ion-icon name="mail-outline" aria-hidden="true"></ion-icon>
+
+              <a href="ekanshshingh12341234@gmail.com" class="footer-link"
+                >ekanshshingh12341234@gmail.com</a
+              >
+            </li>
+          </ul>
+        </div>
+
+        <div class="footer-bottom">
+          <p class="copyright">
+            Copyright 2025 M.S.G.M School. All Rights Reserved by
+            <a
+              href="https://www.amane.xyz/"
+              target="_blank"
+              class="copyright-link"
+              >Saurav yadav</a
+            >
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- 
+    - #BACK TO TOP
+  -->
+
+    <a
+      href="#top"
+      class="back-top-btn"
+      aria-label="Back to top"
+      data-back-top-btn
+    >
+      <ion-icon name="arrow-up"></ion-icon>
+    </a>
+
+    <!-- 
+    - custom js link
+  -->
+    <script src="./assets/js/script.js" defer></script>
+
+    <!-- 
+    - ionicon link
+  -->
+    <script
+      type="module"
+      src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"
+    ></script>
+    <script
+      nomodule
+      src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"
+    ></script>
+  </body>
+</html>
